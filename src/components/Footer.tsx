@@ -192,7 +192,7 @@ const Footer = () => {
             initial={{ opacity: 0, y: 20, scale: 0.8 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.8 }}
-            whileHover={{ y: -5, shadow: "0 25px 50px -12px rgba(255, 183, 3, 0.4)" }}
+            whileHover={{ y: -5, boxShadow: "0 25px 50px -12px rgba(255, 183, 3, 0.4)" }}
             onClick={scrollToTop}
             className="fixed bottom-10 right-10 w-16 h-16 bg-accent text-primary rounded-2xl flex items-center justify-center shadow-2xl z-50 group border border-white/10"
           >
